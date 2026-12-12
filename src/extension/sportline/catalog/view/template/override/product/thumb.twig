@@ -1,0 +1,27 @@
+<article class="sl-card{% if not in_stock %} is-out{% endif %}">
+  <a href="{{ href }}" class="sl-card__image" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="" loading="lazy" width="500" height="500"/></a>
+  <div class="sl-card__badges">
+    {% if not in_stock %}<span class="sl-badge sl-badge--out">Нет в наличии</span>{% elseif percent %}<span class="sl-badge">−{{ percent }}%</span>{% elseif is_new %}<span class="sl-badge sl-badge--new">Новинка</span>{% endif %}
+  </div>
+  <form method="post" data-oc-toggle="ajax" data-oc-load="{{ cart }}" data-oc-target="#cart">
+    <button type="submit" formaction="{{ wishlist_add }}" class="sl-card__wish" data-sl-wish aria-label="{{ button_wishlist }}: {{ name }}"><i class="fa-regular fa-heart"></i></button>
+    <div class="sl-card__body">
+      <h3><a href="{{ href }}">{{ name }}</a></h3>
+      {% if swatches %}
+        <ul class="sl-dots" aria-label="Цвета">
+          {% for swatch in swatches %}<li><img src="image/{{ swatch.image }}" alt="{{ swatch.name }}" title="{{ swatch.name }}" width="14" height="14"/></li>{% endfor %}
+        </ul>
+      {% endif %}
+      {% if review_status and rating %}<div class="sl-stars" role="img" aria-label="Оценка {{ rating }} из 5">{% for i in 1..5 %}<i class="fa-{{ rating < i ? 'regular' : 'solid' }} fa-star"></i>{% endfor %}</div>{% endif %}
+      <div class="sl-card__foot">
+        {% if price %}<div class="sl-price">{% if special %}<ins>{{ special }}</ins> <del>{{ price }}</del>{% else %}<span>{{ price }}</span>{% endif %}</div>{% endif %}
+        {% if in_stock and not has_options %}
+          <button type="submit" formaction="{{ cart_add }}" class="btn btn-primary">{{ button_cart }}</button>
+        {% else %}
+          <a href="{{ href }}" class="btn {{ in_stock ? 'btn-primary' : 'btn-light' }}">{{ in_stock ? 'Выбрать' : 'Подробнее' }}</a>
+        {% endif %}
+      </div>
+    </div>
+    <input type="hidden" name="product_id" value="{{ product_id }}"/><input type="hidden" name="quantity" value="{{ minimum }}"/>
+  </form>
+</article>

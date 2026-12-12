@@ -1,0 +1,8 @@
+Фотографии: StockSnap.io, лицензия CC0 1.0 (можно использовать и изменять без указания автора).
+hero.jpg      The Lazy Artist Gallery  https://stocksnap.io/photo/man-running-APW0W8GBMM
+cat-men.jpg   Direct Media             https://stocksnap.io/photo/stretching-exercises-ZBLTKREN5L
+cat-women.jpg Healthy Living           https://stocksnap.io/photo/stretch-fitness-TRVYWK59ST
+cat-shoes.jpg Healthy Living           https://stocksnap.io/photo/tying-shoe-ZAIWKLWEYA
+cat-acc.jpg   Healthy Living           https://stocksnap.io/photo/shoe-runner-X0BGOIK7NW
+cat-gear.jpg  Kristin Hardwick         https://stocksnap.io/photo/fitness-weights-CYK8OIFEIE
+products/*    собственные рендеры проекта, исходники в scripts/render

@@ -1,0 +1,12 @@
+<section class="sl-section">
+  <div class="container">
+    <h2 class="sl-title">Категории</h2>
+    <div class="sl-cats">
+      {% for category in categories %}
+        <a href="{{ category.href }}" class="sl-cat"{% if category.image %} style="background-image:url('{{ category.image }}')"{% endif %}>
+          <span class="sl-cat__text"><strong>{{ category.name }}</strong><span>{{ category.text }}</span></span>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>

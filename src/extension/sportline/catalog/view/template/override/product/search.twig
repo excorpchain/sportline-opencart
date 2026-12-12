@@ -1,0 +1,38 @@
+{{ header }}
+<div id="product-search" class="container">
+  <ul class="breadcrumb">
+    {% for breadcrumb in breadcrumbs %}<li class="breadcrumb-item"><a href="{{ breadcrumb.href }}">{{ breadcrumb.text }}</a></li>{% endfor %}
+  </ul>
+  <h1 class="sl-title">{{ heading_title }}</h1>
+  <form action="index.php" method="get" class="sl-searchbar">
+    <input type="hidden" name="route" value="product/search"/><input type="hidden" name="language" value="{{ language }}"/><input type="hidden" name="sub_category" value="1"/>
+    <input type="search" name="search" value="{{ search }}" placeholder="Название, описание или артикул" aria-label="{{ entry_search }}" class="form-control"/>
+    <select name="category_id" class="form-select" aria-label="Категория">
+      <option value="0">{{ text_category }}</option>
+      {% for category_1 in categories %}
+        <option value="{{ category_1.category_id }}"{% if category_1.category_id == category_id %} selected{% endif %}>{{ category_1.name }}</option>
+        {% for category_2 in category_1.children %}<option value="{{ category_2.category_id }}"{% if category_2.category_id == category_id %} selected{% endif %}>— {{ category_2.name }}</option>{% endfor %}
+      {% endfor %}
+    </select>
+    <button type="submit" class="btn btn-primary">{{ button_search }}</button>
+  </form>
+  <div class="row">{{ column_left }}
+    <div id="content" class="col">{{ content_top }}
+      {% if products %}
+        <div class="sl-toolbar">
+          <p>{{ results }}</p>
+          <label>Сортировка
+            <select id="input-sort" class="form-select" onchange="location = this.value;">
+              {% for sorts in sorts %}<option value="{{ sorts.href }}"{% if sorts.value == '%s-%s'|format(sort, order) %} selected{% endif %}>{{ sorts.text }}</option>{% endfor %}
+            </select>
+          </label>
+        </div>
+        <div class="sl-grid">{% for product in products %}{{ product }}{% endfor %}</div>
+        <div class="sl-pages">{{ pagination }}</div>
+      {% else %}
+        <div class="sl-empty"><p>{% if search %}<strong>По запросу «{{ search }}» ничего не нашлось.</strong> Попробуйте короче: «худи», «бег», «коврик».{% else %}Введите название товара, слово из описания или артикул.{% endif %}</p></div>
+      {% endif %}
+      {{ content_bottom }}</div>
+    {{ column_right }}</div>
+</div>
+{{ footer }}

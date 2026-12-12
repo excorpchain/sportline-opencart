@@ -1,0 +1,35 @@
+{{ header }}
+<div id="product-category" class="container">
+  <ul class="breadcrumb">
+    {% for breadcrumb in breadcrumbs %}<li class="breadcrumb-item"><a href="{{ breadcrumb.href }}">{{ breadcrumb.text }}</a></li>{% endfor %}
+  </ul>
+  <h1 class="sl-title">{{ heading_title }}</h1>
+  {% if description %}<div class="sl-lead">{{ description }}</div>{% endif %}
+  {% if categories %}
+    <ul class="sl-chips">
+      {% for category in categories %}<li><a href="{{ category.href|split('?')|first }}">{{ category.name }}</a></li>{% endfor %}
+    </ul>
+  {% endif %}
+  <div class="row">{{ column_left }}
+    <div id="content" class="col">{{ content_top }}
+      {% if products %}
+        <div class="sl-toolbar">
+          <p>{{ results }}</p>
+          <label>Сортировка
+            <select id="input-sort" class="form-select" onchange="location = this.value;">
+              {% for sorts in sorts %}<option value="{{ sorts.href }}"{% if sorts.value == '%s-%s'|format(sort, order) %} selected{% endif %}>{{ sorts.text }}</option>{% endfor %}
+            </select>
+          </label>
+        </div>
+        <div class="sl-grid sl-grid--3">{% for product in products %}{{ product }}{% endfor %}</div>
+        <div class="sl-pages">{{ pagination }}</div>
+      {% else %}
+        <div class="sl-empty">
+          <p><strong>Ничего не подошло.</strong> Уберите часть фильтров или расширьте диапазон цены.</p>
+          <a href="{{ (breadcrumbs|last).href|split('?')|first }}" class="btn btn-primary">Показать всю категорию</a>
+        </div>
+      {% endif %}
+      {{ content_bottom }}</div>
+    {{ column_right }}</div>
+</div>
+{{ footer }}

@@ -1,0 +1,55 @@
+name: sportline
+
+services:
+  web:
+    build: .
+    container_name: sportline_web
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:80:80"
+    environment:
+      DB_NAME: ${DB_NAME:?}
+      DB_USER: ${DB_USER:?}
+      DB_PASSWORD: ${DB_PASSWORD:?заполните .env}
+      ADMIN_USER: ${ADMIN_USER:?}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?заполните .env}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:?}
+    volumes:
+      - ./src:/var/www/html
+      - ./storage:/var/www/storage
+      - ./scripts:/var/www/scripts:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+  db:
+    image: mariadb:11.4
+    container_name: sportline_db
+    restart: unless-stopped
+    command: --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci
+    environment:
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?заполните .env}
+      MARIADB_DATABASE: ${DB_NAME}
+      MARIADB_USER: ${DB_USER}
+      MARIADB_PASSWORD: ${DB_PASSWORD}
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./docker/db:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  mail:
+    image: axllent/mailpit:latest
+    environment:
+      MP_SMTP_AUTH_ACCEPT_ANY: "1"
+      MP_SMTP_AUTH_ALLOW_INSECURE: "1"
+    container_name: sportline_mail
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+volumes:
+  db_data:

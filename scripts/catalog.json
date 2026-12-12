@@ -1,0 +1,1435 @@
+{
+ "colors": {
+  "black": [
+   "Чёрный",
+   "#1B1C1E"
+  ],
+  "graphite": [
+   "Графитовый",
+   "#3A4048"
+  ],
+  "white": [
+   "Белый",
+   "#F4F4F2"
+  ],
+  "grey": [
+   "Серый",
+   "#9AA0A6"
+  ],
+  "orange": [
+   "Оранжевый",
+   "#F36B32"
+  ],
+  "blue": [
+   "Синий",
+   "#2F5D8C"
+  ],
+  "navy": [
+   "Тёмно-синий",
+   "#2B2F45"
+  ],
+  "khaki": [
+   "Хаки",
+   "#5B6350"
+  ],
+  "berry": [
+   "Малиновый",
+   "#B8475A"
+  ],
+  "mint": [
+   "Мятный",
+   "#8FB5B8"
+  ],
+  "sky": [
+   "Бирюзовый",
+   "#4FA3B8"
+  ],
+  "lilac": [
+   "Лавандовый",
+   "#A79BC2"
+  ]
+ },
+ "categories": [
+  {
+   "slug": "muzhskaya-odezhda",
+   "name": "Мужская одежда",
+   "img": "cat-men.jpg",
+   "desc": "Футболки, худи, шорты и брюки для зала, бега и города.",
+   "sub": [
+    [
+     "muzhskie-futbolki",
+     "Футболки и лонгсливы"
+    ],
+    [
+     "hudi",
+     "Худи"
+    ],
+    [
+     "muzhskie-shorty",
+     "Шорты"
+    ],
+    [
+     "muzhskie-bryuki",
+     "Спортивные брюки"
+    ]
+   ]
+  },
+  {
+   "slug": "zhenskaya-odezhda",
+   "name": "Женская одежда",
+   "img": "cat-women.jpg",
+   "desc": "Легинсы, топы, футболки и костюмы, которые двигаются вместе с вами.",
+   "sub": [
+    [
+     "leginsy",
+     "Легинсы"
+    ],
+    [
+     "topy",
+     "Топы и майки"
+    ],
+    [
+     "zhenskie-futbolki",
+     "Футболки"
+    ],
+    [
+     "kostyumy",
+     "Спортивные костюмы"
+    ]
+   ]
+  },
+  {
+   "slug": "obuv",
+   "name": "Обувь",
+   "img": "cat-shoes.jpg",
+   "desc": "Кроссовки для бега, тренировок и повседневного ритма.",
+   "sub": [
+    [
+     "krossovki-dlya-bega",
+     "Для бега"
+    ],
+    [
+     "krossovki-dlya-trenirovok",
+     "Для тренировок"
+    ],
+    [
+     "povsednevnye-krossovki",
+     "На каждый день"
+    ]
+   ]
+  },
+  {
+   "slug": "aksessuary",
+   "name": "Аксессуары",
+   "img": "cat-acc.jpg",
+   "desc": "Рюкзаки, бутылки, носки и другие нужные мелочи.",
+   "sub": [
+    [
+     "ryukzaki-i-sumki",
+     "Рюкзаки и сумки"
+    ],
+    [
+     "butylki",
+     "Бутылки"
+    ],
+    [
+     "ekipirovka",
+     "Носки, перчатки, кепки"
+    ]
+   ]
+  },
+  {
+   "slug": "sportivnyj-inventar",
+   "name": "Спортивный инвентарь",
+   "img": "cat-gear.jpg",
+   "desc": "Коврики, эспандеры, скакалки и веса для тренировки дома.",
+   "sub": [
+    [
+     "joga-i-rastyazhka",
+     "Йога и растяжка"
+    ],
+    [
+     "silovye-trenirovki",
+     "Силовые тренировки"
+    ],
+    [
+     "kardio",
+     "Кардио"
+    ]
+   ]
+  }
+ ],
+ "products": [
+  {
+   "sku": "SL-M-101",
+   "slug": "futbolka-train-basic",
+   "name": "Футболка TRAIN BASIC",
+   "cat": "muzhskie-futbolki",
+   "price": 7900,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "black",
+    "white",
+    "graphite"
+   ],
+   "hit": 1,
+   "lead": "Базовая мужская футболка на каждую тренировку.",
+   "text": "Плотный дышащий трикотаж держит форму после стирок. Прямой крой не стесняет плечи, плоские швы не натирают под рюкзаком.",
+   "list": [
+    "Плоские швы",
+    "Усиленная горловина",
+    "Прямой крой"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "60% хлопок, 40% полиэстер",
+    "Посадка": "Прямая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/futbolka-train-basic-black.jpg",
+    "products/futbolka-train-basic-white.jpg",
+    "products/futbolka-train-basic-graphite.jpg"
+   ],
+   "detail": "products/futbolka-train-basic-detail.jpg"
+  },
+  {
+   "sku": "SL-M-102",
+   "slug": "futbolka-dry-run",
+   "name": "Футболка DRY RUN",
+   "cat": "muzhskie-futbolki",
+   "price": 8900,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "blue",
+    "orange",
+    "black"
+   ],
+   "lead": "Лёгкая беговая футболка с отводом влаги.",
+   "text": "Сетчатая ткань быстро сохнет и не липнет к телу. Подходит для интервалов, темповых и длинных пробежек.",
+   "list": [
+    "Ткань 130 г/м²",
+    "Отвод влаги",
+    "Удлинённая спинка"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "100% полиэстер",
+    "Посадка": "Полуприлегающая",
+    "Сезон": "Весна — осень",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/futbolka-dry-run-blue.jpg",
+    "products/futbolka-dry-run-orange.jpg",
+    "products/futbolka-dry-run-black.jpg"
+   ],
+   "detail": "products/futbolka-dry-run-detail.jpg"
+  },
+  {
+   "sku": "SL-M-103",
+   "slug": "longsliv-tempo",
+   "name": "Лонгслив TEMPO",
+   "cat": "muzhskie-futbolki",
+   "price": 10900,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "orange",
+    "graphite"
+   ],
+   "lead": "Первый слой для прохладных пробежек.",
+   "text": "Мягкая эластичная ткань сохраняет тепло на старте и отводит влагу на финише. Узкие манжеты не задираются под курткой.",
+   "list": [
+    "Эластичная ткань",
+    "Узкие манжеты",
+    "Плоские швы"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "88% полиэстер, 12% эластан",
+    "Посадка": "Прилегающая",
+    "Сезон": "Осень — весна",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/longsliv-tempo-orange.jpg",
+    "products/longsliv-tempo-graphite.jpg"
+   ],
+   "detail": "products/longsliv-tempo-detail.jpg"
+  },
+  {
+   "sku": "SL-U-201",
+   "slug": "hudi-active-core",
+   "name": "Худи ACTIVE CORE",
+   "cat": "hudi",
+   "price": 18900,
+   "extra": [
+    "zhenskaya-odezhda"
+   ],
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "grey",
+    "black",
+    "khaki"
+   ],
+   "hit": 1,
+   "lead": "Худи унисекс для разминки, дороги и отдыха.",
+   "text": "Футер с мягким начёсом, объёмный капюшон и карман-кенгуру. Свободный крой для мужчин и женщин.",
+   "list": [
+    "Мягкий начёс",
+    "Объёмный капюшон",
+    "Карман-кенгуру"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Материал": "80% хлопок, 20% полиэстер",
+    "Посадка": "Свободная",
+    "Сезон": "Осень — весна",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/hudi-active-core-grey.jpg",
+    "products/hudi-active-core-black.jpg",
+    "products/hudi-active-core-khaki.jpg"
+   ],
+   "detail": "products/hudi-active-core-detail.jpg"
+  },
+  {
+   "sku": "SL-M-301",
+   "slug": "shorty-pace",
+   "name": "Шорты PACE",
+   "cat": "muzhskie-shorty",
+   "price": 9900,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "black",
+    "blue"
+   ],
+   "lead": "Беговые шорты с лампасами.",
+   "text": "Эластичный пояс со шнурком, карманы и длина чуть выше колена. Не мешают на спринте и в приседе.",
+   "list": [
+    "Пояс со шнурком",
+    "Два кармана",
+    "Быстрое высыхание"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "100% полиэстер",
+    "Посадка": "Свободная",
+    "Сезон": "Лето",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/shorty-pace-black.jpg",
+    "products/shorty-pace-blue.jpg"
+   ],
+   "detail": "products/shorty-pace-detail.jpg"
+  },
+  {
+   "sku": "SL-M-302",
+   "slug": "shorty-power",
+   "name": "Шорты POWER",
+   "cat": "muzhskie-shorty",
+   "price": 10900,
+   "sale": 8700,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "graphite",
+    "khaki"
+   ],
+   "lead": "Удлинённые шорты для силовых тренировок.",
+   "text": "Плотная ткань и широкая штанина для глубоких приседаний. В карманы поместятся телефон и ключи.",
+   "list": [
+    "Износостойкая ткань",
+    "Широкая штанина",
+    "Глубокие карманы"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "90% полиэстер, 10% эластан",
+    "Посадка": "Свободная",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/shorty-power-graphite.jpg",
+    "products/shorty-power-khaki.jpg"
+   ],
+   "detail": "products/shorty-power-detail.jpg"
+  },
+  {
+   "sku": "SL-M-401",
+   "slug": "bryuki-motion",
+   "name": "Спортивные брюки MOTION",
+   "cat": "muzhskie-bryuki",
+   "price": 15900,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "black",
+    "navy"
+   ],
+   "lead": "Прямые тренировочные брюки.",
+   "text": "Гладкая ткань с эластаном тянется во все стороны. Прямой низ удобно надевать поверх кроссовок.",
+   "list": [
+    "Тянутся в 4 стороны",
+    "Прямой низ",
+    "Карманы по бокам"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "92% полиэстер, 8% эластан",
+    "Посадка": "Прямая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/bryuki-motion-black.jpg",
+    "products/bryuki-motion-navy.jpg"
+   ],
+   "detail": "products/bryuki-motion-detail.jpg"
+  },
+  {
+   "sku": "SL-M-402",
+   "slug": "dzhoggery-flow",
+   "name": "Джоггеры FLOW",
+   "cat": "muzhskie-bryuki",
+   "price": 14900,
+   "isNew": 1,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "colors": [
+    "khaki",
+    "grey",
+    "black"
+   ],
+   "lead": "Мягкие джоггеры для тренировок и города.",
+   "text": "Зауженный силуэт, трикотажные манжеты и плотный пояс. Удобно и в зале, и по дороге домой.",
+   "list": [
+    "Трикотажные манжеты",
+    "Зауженный силуэт",
+    "Мягкая изнанка"
+   ],
+   "attr": {
+    "Пол": "Мужской",
+    "Материал": "75% хлопок, 25% полиэстер",
+    "Посадка": "Зауженная",
+    "Сезон": "Осень — весна",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/dzhoggery-flow-khaki.jpg",
+    "products/dzhoggery-flow-grey.jpg",
+    "products/dzhoggery-flow-black.jpg"
+   ],
+   "detail": "products/dzhoggery-flow-detail.jpg"
+  },
+  {
+   "sku": "SL-W-101",
+   "slug": "leginsy-move-flex",
+   "name": "Легинсы MOVE FLEX",
+   "cat": "leginsy",
+   "price": 12900,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "black",
+    "navy",
+    "berry"
+   ],
+   "hit": 1,
+   "lead": "Эластичные легинсы для любых тренировок.",
+   "text": "Плотная ткань не просвечивает в наклоне, высокий пояс мягко держит корпус. Не сползают на беге и в растяжке.",
+   "list": [
+    "Не просвечивают",
+    "Высокий пояс",
+    "Тянутся в 4 стороны"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "78% полиамид, 22% эластан",
+    "Посадка": "Облегающая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/leginsy-move-flex-black.jpg",
+    "products/leginsy-move-flex-navy.jpg",
+    "products/leginsy-move-flex-berry.jpg"
+   ],
+   "detail": "products/leginsy-move-flex-detail.jpg"
+  },
+  {
+   "sku": "SL-W-102",
+   "slug": "leginsy-sculpt-high",
+   "name": "Легинсы SCULPT HIGH",
+   "cat": "leginsy",
+   "price": 14900,
+   "isNew": 1,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "navy",
+    "graphite"
+   ],
+   "lead": "Легинсы с контрастными вставками.",
+   "text": "Боковые панели подчёркивают силуэт, широкий пояс не давит и не скручивается.",
+   "list": [
+    "Боковые панели",
+    "Плотная посадка",
+    "Широкий пояс"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "74% полиамид, 26% эластан",
+    "Посадка": "Облегающая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/leginsy-sculpt-high-navy.jpg",
+    "products/leginsy-sculpt-high-graphite.jpg"
+   ],
+   "detail": "products/leginsy-sculpt-high-detail.jpg"
+  },
+  {
+   "sku": "SL-W-201",
+   "slug": "top-impact",
+   "name": "Топ IMPACT",
+   "cat": "topy",
+   "price": 8900,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "berry",
+    "black"
+   ],
+   "hit": 1,
+   "lead": "Спортивный топ с высокой поддержкой.",
+   "text": "Широкие бретели распределяют нагрузку, плотная резинка фиксирует без давления. Для бега, кроссфита и прыжков.",
+   "list": [
+    "Высокая поддержка",
+    "Широкие бретели",
+    "Плотная резинка"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "80% полиамид, 20% эластан",
+    "Посадка": "Облегающая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/top-impact-berry.jpg",
+    "products/top-impact-black.jpg"
+   ],
+   "detail": "products/top-impact-detail.jpg"
+  },
+  {
+   "sku": "SL-W-202",
+   "slug": "top-balance",
+   "name": "Топ BALANCE",
+   "cat": "topy",
+   "price": 7900,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "lilac",
+    "mint",
+    "black"
+   ],
+   "lead": "Мягкий топ для йоги и пилатеса.",
+   "text": "Тонкие перекрещенные бретели открывают спину и не мешают движению.",
+   "list": [
+    "Лёгкая поддержка",
+    "Перекрёстная спинка",
+    "Мягкая ткань"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "76% полиамид, 24% эластан",
+    "Посадка": "Облегающая",
+    "Сезон": "Круглый год",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/top-balance-lilac.jpg",
+    "products/top-balance-mint.jpg",
+    "products/top-balance-black.jpg"
+   ],
+   "detail": "products/top-balance-detail.jpg"
+  },
+  {
+   "sku": "SL-W-203",
+   "slug": "majka-breeze",
+   "name": "Майка BREEZE",
+   "cat": "topy",
+   "price": 6900,
+   "sale": 5500,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "mint",
+    "white",
+    "orange"
+   ],
+   "lead": "Лёгкая майка для жарких тренировок.",
+   "text": "Глубокие проймы и свободный низ хорошо проветриваются. Сочетается с топами и легинсами SPORTLINE.",
+   "list": [
+    "Глубокие проймы",
+    "Быстро сохнет",
+    "Свободный низ"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "100% полиэстер",
+    "Посадка": "Свободная",
+    "Сезон": "Лето",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/majka-breeze-mint.jpg",
+    "products/majka-breeze-white.jpg",
+    "products/majka-breeze-orange.jpg"
+   ],
+   "detail": "products/majka-breeze-detail.jpg"
+  },
+  {
+   "sku": "SL-W-301",
+   "slug": "futbolka-air-light",
+   "name": "Футболка AIR LIGHT",
+   "cat": "zhenskie-futbolki",
+   "price": 7500,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "white",
+    "lilac",
+    "sky"
+   ],
+   "lead": "Приталенная футболка для фитнеса.",
+   "text": "Тонкий трикотаж и аккуратный силуэт. Удлинённая спинка не задирается при наклонах.",
+   "list": [
+    "Приталенный крой",
+    "Тонкий трикотаж",
+    "Удлинённая спинка"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "92% полиэстер, 8% эластан",
+    "Посадка": "Приталенная",
+    "Сезон": "Весна — осень",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/futbolka-air-light-white.jpg",
+    "products/futbolka-air-light-lilac.jpg",
+    "products/futbolka-air-light-sky.jpg"
+   ],
+   "detail": "products/futbolka-air-light-detail.jpg"
+  },
+  {
+   "sku": "SL-W-401",
+   "slug": "kostyum-urban-set",
+   "name": "Спортивный костюм URBAN SET",
+   "cat": "kostyumy",
+   "price": 32900,
+   "isNew": 1,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "graphite",
+    "berry"
+   ],
+   "lead": "Костюм из худи на молнии и джоггеров.",
+   "text": "Плотный футер, контрастные лампасы и удобные карманы. Носите комплектом или по отдельности.",
+   "list": [
+    "Худи на молнии",
+    "Джоггеры с лампасами",
+    "Четыре кармана"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "80% хлопок, 20% полиэстер",
+    "Посадка": "Свободная",
+    "Сезон": "Осень — весна",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/kostyum-urban-set-graphite.jpg",
+    "products/kostyum-urban-set-berry.jpg"
+   ],
+   "detail": "products/kostyum-urban-set-detail.jpg"
+  },
+  {
+   "sku": "SL-W-402",
+   "slug": "kostyum-flow-set",
+   "name": "Спортивный костюм FLOW SET",
+   "cat": "kostyumy",
+   "price": 29900,
+   "sale": 24900,
+   "sizes": [
+    "XS",
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "lilac",
+    "navy"
+   ],
+   "lead": "Мягкий костюм для разминки и отдыха.",
+   "text": "Худи без молнии и джоггеры из тонкого футера. Удобно в дороге, на растяжке и в выходной.",
+   "list": [
+    "Тонкий футер",
+    "Мягкие манжеты",
+    "Пояс со шнурком"
+   ],
+   "attr": {
+    "Пол": "Женский",
+    "Материал": "70% хлопок, 30% полиэстер",
+    "Посадка": "Свободная",
+    "Сезон": "Весна — осень",
+    "Уход": "Стирка при 30 °C, без отбеливания"
+   },
+   "images": [
+    "products/kostyum-flow-set-lilac.jpg",
+    "products/kostyum-flow-set-navy.jpg"
+   ],
+   "detail": "products/kostyum-flow-set-detail.jpg"
+  },
+  {
+   "sku": "SL-S-101",
+   "slug": "krossovki-run-pro",
+   "name": "Кроссовки RUN PRO",
+   "cat": "krossovki-dlya-bega",
+   "price": 29900,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "colors": [
+    "orange",
+    "black"
+   ],
+   "hit": 1,
+   "lead": "Универсальные беговые кроссовки на каждый день.",
+   "text": "Упругая пена смягчает приземление, сетчатый верх дышит, жёсткий задник держит пятку.",
+   "list": [
+    "Перепад 8 мм",
+    "Дышащая сетка",
+    "Упругая пена"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "Бег по асфальту",
+    "Материал верха": "Сетка, синтетика",
+    "Подошва": "EVA + резина",
+    "Вес": "265 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-run-pro-orange.jpg",
+    "products/krossovki-run-pro-black.jpg"
+   ],
+   "detail": "products/krossovki-run-pro-detail.jpg"
+  },
+  {
+   "sku": "SL-S-102",
+   "slug": "krossovki-run-lite",
+   "name": "Кроссовки RUN LITE",
+   "cat": "krossovki-dlya-bega",
+   "price": 24900,
+   "sale": 19900,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44"
+   ],
+   "colors": [
+    "white",
+    "navy"
+   ],
+   "lead": "Лёгкие кроссовки для темповых тренировок.",
+   "text": "Мало веса и гибкая подошва. Бесшовный верх садится по ноге и не натирает на длинных дистанциях.",
+   "list": [
+    "Бесшовный верх",
+    "Вес 210 г",
+    "Гибкая подошва"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "Темповый бег",
+    "Материал верха": "Бесшовная сетка",
+    "Подошва": "EVA",
+    "Вес": "210 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-run-lite-white.jpg",
+    "products/krossovki-run-lite-navy.jpg"
+   ],
+   "detail": "products/krossovki-run-lite-detail.jpg"
+  },
+  {
+   "sku": "SL-S-103",
+   "slug": "krossovki-trail-grip",
+   "name": "Кроссовки TRAIL GRIP",
+   "cat": "krossovki-dlya-bega",
+   "price": 34900,
+   "isNew": 1,
+   "sizes": [
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "colors": [
+    "khaki",
+    "graphite"
+   ],
+   "lead": "Трейловые кроссовки для троп и бездорожья.",
+   "text": "Глубокий протектор цепляется за грунт и мокрые камни. Усиленный мыс защищает пальцы от корней и щебня.",
+   "list": [
+    "Протектор 5 мм",
+    "Усиленный мыс",
+    "Водоотталкивающая пропитка"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "Трейлраннинг",
+    "Материал верха": "Рипстоп, ТПУ",
+    "Подошва": "EVA + цепкая резина",
+    "Вес": "310 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-trail-grip-khaki.jpg",
+    "products/krossovki-trail-grip-graphite.jpg"
+   ],
+   "detail": "products/krossovki-trail-grip-detail.jpg"
+  },
+  {
+   "sku": "SL-S-104",
+   "slug": "krossovki-sprint-x",
+   "name": "Кроссовки SPRINT X",
+   "cat": "krossovki-dlya-bega",
+   "price": 36900,
+   "isNew": 1,
+   "sizes": [
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "colors": [
+    "blue",
+    "orange"
+   ],
+   "lead": "Скоростная модель для забегов.",
+   "text": "Жёсткая пластина и изогнутая подошва помогают держать темп на соревнованиях.",
+   "list": [
+    "Пластина в подошве",
+    "Изогнутый профиль",
+    "Вес 198 г"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "Соревнования",
+    "Материал верха": "Инженерная сетка",
+    "Подошва": "Лёгкая пена, пластина",
+    "Вес": "198 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-sprint-x-blue.jpg",
+    "products/krossovki-sprint-x-orange.jpg"
+   ],
+   "detail": "products/krossovki-sprint-x-detail.jpg"
+  },
+  {
+   "sku": "SL-S-201",
+   "slug": "krossovki-gym-force",
+   "name": "Кроссовки GYM FORCE",
+   "cat": "krossovki-dlya-trenirovok",
+   "price": 27900,
+   "sizes": [
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "colors": [
+    "black",
+    "grey"
+   ],
+   "hit": 1,
+   "lead": "Устойчивые кроссовки для зала.",
+   "text": "Плоская плотная подошва стабилизирует стопу в приседе и тяге. Боковая поддержка помогает на выпадах и прыжках.",
+   "list": [
+    "Плоская подошва",
+    "Боковая поддержка",
+    "Износостойкий носок"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "Силовые и функциональные тренировки",
+    "Материал верха": "Сетка, ТПУ",
+    "Подошва": "Плотная резина",
+    "Вес": "330 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-gym-force-black.jpg",
+    "products/krossovki-gym-force-grey.jpg"
+   ],
+   "detail": "products/krossovki-gym-force-detail.jpg"
+  },
+  {
+   "sku": "SL-S-301",
+   "slug": "krossovki-street-move",
+   "name": "Кроссовки STREET MOVE",
+   "cat": "povsednevnye-krossovki",
+   "price": 22900,
+   "sizes": [
+    "36",
+    "37",
+    "38",
+    "39",
+    "40",
+    "41",
+    "42",
+    "43",
+    "44",
+    "45"
+   ],
+   "colors": [
+    "white",
+    "black"
+   ],
+   "lead": "Минималистичные кроссовки для города.",
+   "text": "Чистые линии, мягкая стелька и прочная подошва. Подходят и к джоггерам, и к джинсам.",
+   "list": [
+    "Мягкая стелька",
+    "Прошитая подошва",
+    "Лаконичный дизайн"
+   ],
+   "attr": {
+    "Пол": "Унисекс",
+    "Назначение": "На каждый день",
+    "Материал верха": "Экокожа",
+    "Подошва": "Резина",
+    "Вес": "360 г (размер 42)"
+   },
+   "images": [
+    "products/krossovki-street-move-white.jpg",
+    "products/krossovki-street-move-black.jpg"
+   ],
+   "detail": "products/krossovki-street-move-detail.jpg"
+  },
+  {
+   "sku": "SL-A-101",
+   "slug": "ryukzak-sport-20l",
+   "name": "Рюкзак SPORT 20L",
+   "cat": "ryukzaki-i-sumki",
+   "price": 14500,
+   "colors": [
+    "graphite",
+    "blue",
+    "khaki"
+   ],
+   "hit": 1,
+   "lead": "Компактный рюкзак для зала и города.",
+   "text": "Отделение для ноутбука до 15 дюймов, большой передний карман и мягкие лямки. Ткань с водоотталкивающей пропиткой.",
+   "list": [
+    "Объём 20 л",
+    "Отсек для ноутбука",
+    "Водоотталкивающая ткань"
+   ],
+   "attr": {
+    "Объём": "20 л",
+    "Материал": "Нейлон 600D",
+    "Размеры": "46 × 30 × 16 см",
+    "Вес": "680 г"
+   },
+   "images": [
+    "products/ryukzak-sport-20l-graphite.jpg",
+    "products/ryukzak-sport-20l-blue.jpg",
+    "products/ryukzak-sport-20l-khaki.jpg"
+   ],
+   "detail": "products/ryukzak-sport-20l-detail.jpg"
+  },
+  {
+   "sku": "SL-A-102",
+   "slug": "sumka-gym-duffel-35l",
+   "name": "Сумка GYM DUFFEL 35L",
+   "cat": "ryukzaki-i-sumki",
+   "price": 16900,
+   "isNew": 1,
+   "colors": [
+    "graphite",
+    "navy"
+   ],
+   "lead": "Вместительная сумка для тренировок и поездок.",
+   "text": "Широкая молния открывает доступ ко всем вещам сразу. Внутри есть карман для влажной одежды.",
+   "list": [
+    "Объём 35 л",
+    "Карман для влажных вещей",
+    "Широкая молния"
+   ],
+   "attr": {
+    "Объём": "35 л",
+    "Материал": "Полиэстер с пропиткой",
+    "Размеры": "52 × 28 × 26 см",
+    "Вес": "820 г"
+   },
+   "images": [
+    "products/sumka-gym-duffel-35l-graphite.jpg",
+    "products/sumka-gym-duffel-35l-navy.jpg"
+   ],
+   "detail": "products/sumka-gym-duffel-35l-detail.jpg"
+  },
+  {
+   "sku": "SL-A-201",
+   "slug": "butylka-hydro-750",
+   "name": "Бутылка HYDRO 750 мл",
+   "cat": "butylki",
+   "price": 4500,
+   "colors": [
+    "sky",
+    "orange",
+    "graphite"
+   ],
+   "hit": 1,
+   "lead": "Спортивная бутылка с быстрым клапаном.",
+   "text": "Форма с перехватом не выскальзывает из руки, клапан открывается одним движением.",
+   "list": [
+    "Объём 750 мл",
+    "Без BPA",
+    "Клапан против протечек"
+   ],
+   "attr": {
+    "Объём": "750 мл",
+    "Материал": "Тритан",
+    "Размеры": "25 × 7,5 см",
+    "Вес": "140 г"
+   },
+   "images": [
+    "products/butylka-hydro-750-sky.jpg",
+    "products/butylka-hydro-750-orange.jpg",
+    "products/butylka-hydro-750-graphite.jpg"
+   ],
+   "detail": "products/butylka-hydro-750-detail.jpg"
+  },
+  {
+   "sku": "SL-A-202",
+   "slug": "butylka-steel-500",
+   "name": "Термобутылка STEEL 500 мл",
+   "cat": "butylki",
+   "price": 7900,
+   "colors": [
+    "white",
+    "black",
+    "berry"
+   ],
+   "lead": "Стальная термобутылка с двойными стенками.",
+   "text": "Держит холод до 24 часов и тепло до 12 часов. Матовое покрытие не скользит в руке.",
+   "list": [
+    "Холод до 24 ч",
+    "Тепло до 12 ч",
+    "Матовое покрытие"
+   ],
+   "attr": {
+    "Объём": "500 мл",
+    "Материал": "Нержавеющая сталь",
+    "Размеры": "26 × 7 см",
+    "Вес": "320 г"
+   },
+   "images": [
+    "products/butylka-steel-500-white.jpg",
+    "products/butylka-steel-500-black.jpg",
+    "products/butylka-steel-500-berry.jpg"
+   ],
+   "detail": "products/butylka-steel-500-detail.jpg"
+  },
+  {
+   "sku": "SL-A-301",
+   "slug": "noski-run-crew",
+   "name": "Носки RUN CREW, 3 пары",
+   "cat": "ekipirovka",
+   "price": 2900,
+   "sizes": [
+    "36–39",
+    "40–43",
+    "44–46"
+   ],
+   "colors": [
+    "white",
+    "black"
+   ],
+   "lead": "Комплект из трёх пар беговых носков.",
+   "text": "Усиленные пятка и мыс, мягкая резинка и зоны вентиляции. Плоский шов не натирает пальцы.",
+   "list": [
+    "3 пары в комплекте",
+    "Усиленные зоны",
+    "Плоский шов"
+   ],
+   "attr": {
+    "Материал": "75% хлопок, 22% полиамид, 3% эластан",
+    "Комплектация": "3 пары",
+    "Уход": "Стирка при 40 °C"
+   },
+   "images": [
+    "products/noski-run-crew-white.jpg",
+    "products/noski-run-crew-black.jpg"
+   ],
+   "detail": "products/noski-run-crew-detail.jpg"
+  },
+  {
+   "sku": "SL-A-302",
+   "slug": "perchatki-grip",
+   "name": "Перчатки GRIP",
+   "cat": "ekipirovka",
+   "price": 5900,
+   "sizes": [
+    "S",
+    "M",
+    "L"
+   ],
+   "colors": [
+    "black",
+    "graphite"
+   ],
+   "lead": "Перчатки для зала и турника.",
+   "text": "Нескользящая ладонь бережёт кожу, фиксатор поддерживает запястье, тыльная сторона из дышащей сетки.",
+   "list": [
+    "Нескользящая ладонь",
+    "Фиксатор запястья",
+    "Дышащая сетка"
+   ],
+   "attr": {
+    "Материал": "Микрофибра, сетка",
+    "Назначение": "Силовые тренировки",
+    "Уход": "Ручная стирка"
+   },
+   "images": [
+    "products/perchatki-grip-black.jpg",
+    "products/perchatki-grip-graphite.jpg"
+   ],
+   "detail": "products/perchatki-grip-detail.jpg"
+  },
+  {
+   "sku": "SL-A-303",
+   "slug": "kepka-pace",
+   "name": "Кепка PACE",
+   "cat": "ekipirovka",
+   "price": 5500,
+   "sale": 4400,
+   "colors": [
+    "black",
+    "white",
+    "blue"
+   ],
+   "lead": "Лёгкая кепка для бега и прогулок.",
+   "text": "Быстросохнущая ткань, мягкая внутренняя лента и регулируемая застёжка. Козырёк держит форму.",
+   "list": [
+    "Быстро сохнет",
+    "Регулируемый размер",
+    "Вес 70 г"
+   ],
+   "attr": {
+    "Материал": "100% полиэстер",
+    "Размеры": "Регулируемый, 55–60 см",
+    "Вес": "70 г"
+   },
+   "images": [
+    "products/kepka-pace-black.jpg",
+    "products/kepka-pace-white.jpg",
+    "products/kepka-pace-blue.jpg"
+   ],
+   "detail": "products/kepka-pace-detail.jpg"
+  },
+  {
+   "sku": "SL-E-101",
+   "slug": "kovrik-yoga-grip",
+   "name": "Коврик YOGA GRIP",
+   "cat": "joga-i-rastyazhka",
+   "price": 9500,
+   "colors": [
+    "blue",
+    "berry",
+    "mint"
+   ],
+   "hit": 1,
+   "lead": "Коврик с нескользящей поверхностью.",
+   "text": "Фактурное покрытие держит ладони и стопы в динамичной практике. Плотная основа бережёт колени.",
+   "list": [
+    "Нескользящая поверхность",
+    "Толщина 6 мм",
+    "Ремень для переноски"
+   ],
+   "attr": {
+    "Материал": "ТПЭ",
+    "Размеры": "183 × 61 × 0,6 см",
+    "Вес": "950 г",
+    "Комплектация": "Коврик, ремень"
+   },
+   "images": [
+    "products/kovrik-yoga-grip-blue.jpg",
+    "products/kovrik-yoga-grip-berry.jpg",
+    "products/kovrik-yoga-grip-mint.jpg"
+   ],
+   "detail": "products/kovrik-yoga-grip-detail.jpg"
+  },
+  {
+   "sku": "SL-E-102",
+   "slug": "rolik-foam-roll",
+   "name": "Массажный ролик FOAM ROLL",
+   "cat": "joga-i-rastyazhka",
+   "price": 7500,
+   "colors": [
+    "graphite",
+    "orange"
+   ],
+   "lead": "Ролик для самомассажа после тренировки.",
+   "text": "Рельефная поверхность помогает размять мышцы после нагрузки. Жёсткий каркас выдерживает до 150 кг.",
+   "list": [
+    "Рельефная поверхность",
+    "Нагрузка до 150 кг",
+    "Длина 33 см"
+   ],
+   "attr": {
+    "Материал": "ЭВА, АБС-пластик",
+    "Размеры": "33 × 14 см",
+    "Вес": "780 г",
+    "Максимальная нагрузка": "150 кг"
+   },
+   "images": [
+    "products/rolik-foam-roll-graphite.jpg",
+    "products/rolik-foam-roll-orange.jpg"
+   ],
+   "detail": "products/rolik-foam-roll-detail.jpg"
+  },
+  {
+   "sku": "SL-E-103",
+   "slug": "fitbol-balance-65",
+   "name": "Фитбол BALANCE BALL 65 см",
+   "cat": "joga-i-rastyazhka",
+   "price": 8900,
+   "out": 1,
+   "colors": [
+    "grey",
+    "lilac"
+   ],
+   "lead": "Мяч для баланса, растяжки и пресса.",
+   "text": "При проколе воздух выходит медленно. Матовая рифлёная поверхность не скользит на полу.",
+   "list": [
+    "Диаметр 65 см",
+    "Антиразрыв",
+    "Насос в комплекте"
+   ],
+   "attr": {
+    "Материал": "ПВХ",
+    "Размеры": "Диаметр 65 см",
+    "Вес": "1,1 кг",
+    "Максимальная нагрузка": "200 кг",
+    "Комплектация": "Мяч, насос"
+   },
+   "images": [
+    "products/fitbol-balance-65-grey.jpg",
+    "products/fitbol-balance-65-lilac.jpg"
+   ],
+   "detail": "products/fitbol-balance-65-detail.jpg"
+  },
+  {
+   "sku": "SL-E-201",
+   "slug": "nabor-espanderov-band-set",
+   "name": "Набор эспандеров BAND SET",
+   "cat": "silovye-trenirovki",
+   "price": 6900,
+   "hit": 1,
+   "lead": "Пять лент с разным сопротивлением.",
+   "text": "Для лёгкой разминки и силовой работы: просто смените ленту. Чехол поместится в любую сумку.",
+   "list": [
+    "5 уровней нагрузки",
+    "Натуральный латекс",
+    "Чехол в комплекте"
+   ],
+   "attr": {
+    "Материал": "Латекс",
+    "Сопротивление": "3–25 кг",
+    "Комплектация": "5 лент, чехол",
+    "Вес": "240 г"
+   },
+   "images": [
+    "products/nabor-espanderov-band-set.jpg"
+   ],
+   "detail": "products/nabor-espanderov-band-set-detail.jpg"
+  },
+  {
+   "sku": "SL-E-202",
+   "slug": "ganteli-hex-5",
+   "name": "Гантели HEX 2 × 5 кг",
+   "cat": "silovye-trenirovki",
+   "price": 15900,
+   "lead": "Пара шестигранных гантелей.",
+   "text": "Обрезиненные грани не катятся и берегут пол. Рифлёный гриф надёжно лежит в руке.",
+   "list": [
+    "2 гантели по 5 кг",
+    "Не катятся",
+    "Рифлёный гриф"
+   ],
+   "attr": {
+    "Материал": "Чугун, резина, хром",
+    "Вес": "2 × 5 кг",
+    "Комплектация": "2 гантели"
+   },
+   "images": [
+    "products/ganteli-hex-5.jpg"
+   ],
+   "detail": "products/ganteli-hex-5-detail.jpg"
+  },
+  {
+   "sku": "SL-E-203",
+   "slug": "girya-kettle-12",
+   "name": "Гиря KETTLE 12 кг",
+   "cat": "silovye-trenirovki",
+   "price": 17900,
+   "isNew": 1,
+   "lead": "Гиря для свингов, рывков и приседов.",
+   "text": "Цельнолитой корпус с порошковым покрытием и широкой ручкой под две ладони. Плоское дно для устойчивости.",
+   "list": [
+    "Цельное литьё",
+    "Широкая ручка",
+    "Плоское дно"
+   ],
+   "attr": {
+    "Материал": "Чугун, порошковое покрытие",
+    "Вес": "12 кг",
+    "Размеры": "25 × 18 см"
+   },
+   "images": [
+    "products/girya-kettle-12.jpg"
+   ],
+   "detail": "products/girya-kettle-12-detail.jpg"
+  },
+  {
+   "sku": "SL-E-301",
+   "slug": "skakalka-speed-rope",
+   "name": "Скакалка SPEED ROPE",
+   "cat": "kardio",
+   "price": 3900,
+   "sale": 2900,
+   "hit": 1,
+   "colors": [
+    "black",
+    "orange"
+   ],
+   "lead": "Скоростная скакалка на подшипниках.",
+   "text": "Стальной трос в оболочке вращается без перекручивания. Длина регулируется под любой рост.",
+   "list": [
+    "Подшипники в ручках",
+    "Регулируемая длина",
+    "Нескользящие ручки"
+   ],
+   "attr": {
+    "Материал": "Сталь, ПВХ, АБС-пластик",
+    "Размеры": "Длина до 3 м",
+    "Вес": "160 г"
+   },
+   "images": [
+    "products/skakalka-speed-rope-black.jpg",
+    "products/skakalka-speed-rope-orange.jpg"
+   ],
+   "detail": "products/skakalka-speed-rope-detail.jpg"
+  }
+ ]
+}

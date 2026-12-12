@@ -1,0 +1,27 @@
+{% if categories %}
+  <nav id="sl-nav" class="sl-nav offcanvas-lg offcanvas-start" tabindex="-1" aria-label="{{ text_category }}">
+    <div class="offcanvas-header d-lg-none">
+      <strong>Каталог</strong>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sl-nav" aria-label="Закрыть"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div class="container">
+        <ul class="sl-nav__list">
+          {% for category in categories %}
+            <li class="sl-nav__item">
+              <a href="{{ category.href }}" class="sl-nav__link">{{ category.name }}</a>
+              {% if category.children %}
+                <ul class="sl-nav__sub">
+                  {% for child in category.children %}
+                    <li><a href="{{ child.href }}">{{ child.name }}</a></li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </li>
+          {% endfor %}
+          <li class="sl-nav__item"><a href="{{ special }}" class="sl-nav__link sl-nav__link--sale">Скидки</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+{% endif %}

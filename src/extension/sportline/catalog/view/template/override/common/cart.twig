@@ -1,0 +1,31 @@
+{% set count = 0 %}{% for product in products %}{% set count = count + product.quantity %}{% endfor %}
+<div class="dropdown">
+  <button type="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" class="sl-icon" aria-expanded="false" aria-label="{{ text_cart }}"><i class="fa-solid fa-bag-shopping"></i><span>Корзина</span>{% if count %}<b class="sl-count">{{ count }}</b>{% endif %}</button>
+  <div class="dropdown-menu dropdown-menu-end sl-cart">
+    {% if products %}
+      <ul class="sl-cart__list">
+        {% for product in products %}
+          <li>
+            {% if product.thumb %}<a href="{{ product.href }}"><img src="{{ product.thumb }}" alt="" width="64" height="64"/></a>{% endif %}
+            <div>
+              <a href="{{ product.href }}">{{ product.name }}</a>
+              {% for option in product.option %}<small>{{ option.name }}: {{ option.value }}</small>{% endfor %}
+              <small>{{ product.quantity }} шт. · <strong>{{ product.total }}</strong></small>
+            </div>
+            <form action="{{ remove }}" method="post" data-oc-toggle="ajax" data-oc-load="{{ list }}" data-oc-target="#cart">
+              <input type="hidden" name="key" value="{{ product.cart_id }}">
+              <button type="submit" class="sl-x" aria-label="{{ button_remove }}: {{ product.name }}"><i class="fa-solid fa-xmark"></i></button>
+            </form>
+          </li>
+        {% endfor %}
+      </ul>
+      <dl class="sl-cart__totals">
+        {% for total in totals %}<div><dt>{{ total.title }}</dt><dd>{{ total.text }}</dd></div>{% endfor %}
+      </dl>
+      <a href="{{ checkout }}" class="btn btn-primary w-100">{{ text_checkout }}</a>
+      <a href="{{ cart }}" class="btn btn-light w-100 mt-2">{{ text_cart }}</a>
+    {% else %}
+      <p class="sl-cart__empty">Корзина пуста. Добавьте товар из каталога.</p>
+    {% endif %}
+  </div>
+</div>

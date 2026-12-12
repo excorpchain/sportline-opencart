@@ -1,0 +1,43 @@
+  </main>
+  <footer class="sl-footer">
+    <div class="container">
+      <div class="sl-footer__grid">
+        <div>
+          <a href="{{ home }}"><img src="image/catalog/sportline/logo-white.png" alt="SPORTLINE" width="190" height="33"/></a>
+          <p class="sl-footer__slogan">Двигайся к большему</p>
+          <p>{{ telephone }}<br>{{ email }}<br>{{ address|nl2br }}</p>
+        </div>
+        <div>
+          <h2>Каталог</h2>
+          <ul>
+            {% for category in categories %}<li><a href="{{ category.href }}">{{ category.name }}</a></li>{% endfor %}
+            <li><a href="{{ special }}">Скидки</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Покупателям</h2>
+          <ul>
+            {% for information in informations %}<li><a href="{{ information.href }}">{{ information.title }}</a></li>{% endfor %}
+            <li><a href="{{ contact }}">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{{ text_account }}</h2>
+          <ul>
+            <li><a href="{{ account }}">{{ text_account }}</a></li>
+            <li><a href="{{ order }}">{{ text_order }}</a></li>
+            <li><a href="{{ wishlist }}">Избранное</a></li>
+            <li><a href="{{ return }}">{{ text_return }}</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="sl-footer__note">© {{ 'now'|date('Y') }} SPORTLINE. Все права защищены.</p>
+    </div>
+  </footer>
+</div>
+{{ cookie }}
+<script src="{{ bootstrap }}"></script>
+{% for script in scripts %}
+  <script src="{{ script.href }}"></script>
+{% endfor %}
+</body></html>

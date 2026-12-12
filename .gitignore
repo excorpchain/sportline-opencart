@@ -1,0 +1,11 @@
+.env
+backups/
+scripts/render/node_modules/
+storage/cache/*
+storage/logs/*
+storage/session/*
+storage/upload/*
+storage/download/*
+src/image/cache/*
+!storage/*/index.html
+!src/image/cache/index.html

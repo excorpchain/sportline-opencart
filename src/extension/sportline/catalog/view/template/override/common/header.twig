@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html dir="{{ direction }}" lang="{{ lang }}">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20242A">
+  <title>{{ title }}</title>
+  <base href="{{ base }}"/>
+  {% if description %}
+    <meta name="description" content="{{ description }}"/>
+  {% endif %}
+  {% if keywords %}
+    <meta name="keywords" content="{{ keywords }}"/>
+  {% endif %}
+  <link rel="preload" href="extension/sportline/catalog/view/stylesheet/fonts/display-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="{{ jquery }}"></script>
+  <link href="{{ bootstrap }}" rel="stylesheet" media="screen"/>
+  <link href="{{ icons }}" rel="stylesheet"/>
+  <link href="{{ stylesheet }}" rel="stylesheet"/>
+  {% for style in styles %}
+    <link href="{{ style.href }}" rel="{{ style.rel }}" media="{{ style.media }}"/>
+  {% endfor %}
+  <link href="extension/sportline/catalog/view/stylesheet/sportline.css?v={{ sl_version }}" rel="stylesheet"/>
+  <script src="catalog/view/javascript/common.js"></script>
+  <script src="extension/sportline/catalog/view/javascript/sportline.js?v={{ sl_version }}" defer></script>
+  {% if icon %}
+    <link rel="icon" href="{{ icon }}" type="image/png">
+  {% endif %}
+  {% for script in scripts %}
+    <script src="{{ script.href }}"></script>
+  {% endfor %}
+  {% for link in links %}
+    <link href="{{ link.href }}" rel="{{ link.rel }}"/>
+  {% endfor %}
+  {% for analytic in analytics %}
+    {{ analytic }}
+  {% endfor %}
+</head>
+<body>
+<a href="#main" class="sl-skip">К содержимому</a>
+<div id="container">
+  <div id="alert" role="status" aria-live="polite"></div>
+  <div class="sl-top">
+    <div class="container">
+      <a href="{{ delivery }}">Бесплатная доставка от 30 000 ₸</a>
+      <a href="{{ contact }}" class="d-none d-sm-inline">{{ telephone }}</a>
+    </div>
+  </div>
+  <header class="sl-header">
+    <div class="container sl-header__row">
+      <button type="button" class="sl-icon d-lg-none" data-bs-toggle="offcanvas" data-bs-target="#sl-nav" aria-controls="sl-nav" aria-label="Открыть меню"><i class="fa-solid fa-bars"></i></button>
+      <a href="{{ home }}" class="sl-logo">{% if logo %}<img src="{{ logo }}" alt="{{ name }}" width="190" height="33"/>{% else %}{{ name }}{% endif %}</a>
+      <div class="sl-search">{{ search }}</div>
+      <div class="sl-actions">
+        <div class="dropdown">
+          <button type="button" class="sl-icon" data-bs-toggle="dropdown" aria-expanded="false" aria-label="{{ text_account }}"><i class="fa-regular fa-user"></i><span>{% if logged %}Кабинет{% else %}Войти{% endif %}</span></button>
+          <ul class="dropdown-menu dropdown-menu-end">
+            {% if not logged %}
+              <li><a href="{{ login }}" class="dropdown-item">{{ text_login }}</a></li>
+              <li><a href="{{ register }}" class="dropdown-item">{{ text_register }}</a></li>
+            {% else %}
+              <li><a href="{{ account }}" class="dropdown-item">{{ text_account }}</a></li>
+              <li><a href="{{ order }}" class="dropdown-item">{{ text_order }}</a></li>
+              <li><a href="{{ logout }}" class="dropdown-item">{{ text_logout }}</a></li>
+            {% endif %}
+          </ul>
+        </div>
+        <a href="{{ wishlist }}" class="sl-icon" id="wishlist-total" aria-label="{{ text_wishlist }}"><i class="fa-regular fa-heart"></i><span>Избранное</span><b class="sl-count{% if not wishlist_total %} d-none{% endif %}">{{ wishlist_total }}</b></a>
+        <div id="cart">{{ cart }}</div>
+      </div>
+    </div>
+    {{ menu }}
+  </header>
+  <main id="main">
